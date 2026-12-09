@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "atomiq-agents",
+  "description": "The Atomiq plugin for Claude Code: the Atomiq skill and the Atomiq MCP server.",
+  "owner": {
+    "name": "Atomiq Labs Inc.",
+    "email": "support@tryatomiq.com",
+    "url": "https://tryatomiq.com"
+  },
+  "plugins": [
+    {
+      "name": "atomiq",
+      "source": "./plugins/atomiq",
+      "description": "Build, check and change spreadsheets and financial models with Atomiq, an AI spreadsheet that calculates every formula.",
+      "category": "productivity"
+    }
+  ]
+}

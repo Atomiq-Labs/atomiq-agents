@@ -1,0 +1,20 @@
+{
+  "name": "atomiq-agents",
+  "interface": {
+    "displayName": "Atomiq"
+  },
+  "plugins": [
+    {
+      "name": "atomiq",
+      "source": {
+        "source": "local",
+        "path": "./plugins/atomiq"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "atomiq",
+  "description": "Build, check and change spreadsheets and financial models with Atomiq, an AI spreadsheet that calculates every formula.",
+  "author": {
+    "name": "Atomiq Labs Inc.",
+    "email": "support@tryatomiq.com",
+    "url": "https://tryatomiq.com"
+  },
+  "homepage": "https://tryatomiq.com/agents",
+  "repository": "https://github.com/Atomiq-Labs/atomiq-agents",
+  "keywords": ["spreadsheet", "excel", "xlsx", "financial-model"],
+  "skills": "./skills/",
+  "mcpServers": "./codex-mcp.json",
+  "interface": {
+    "displayName": "Atomiq",
+    "shortDescription": "Spreadsheets and financial models that calculate every formula",
+    "developerName": "Atomiq Labs Inc.",
+    "category": "Productivity",
+    "websiteURL": "https://tryatomiq.com"
+  }
+}
