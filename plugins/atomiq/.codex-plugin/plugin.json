@@ -8,7 +8,12 @@
   },
   "homepage": "https://tryatomiq.com/agents",
   "repository": "https://github.com/Atomiq-Labs/atomiq-agents",
-  "keywords": ["spreadsheet", "excel", "xlsx", "financial-model"],
+  "keywords": [
+    "spreadsheet",
+    "excel",
+    "xlsx",
+    "financial-model"
+  ],
   "skills": "./skills/",
   "mcpServers": "./codex-mcp.json",
   "interface": {
@@ -17,5 +22,6 @@
     "developerName": "Atomiq Labs Inc.",
     "category": "Productivity",
     "websiteURL": "https://tryatomiq.com"
-  }
+  },
+  "license": "MIT"
 }

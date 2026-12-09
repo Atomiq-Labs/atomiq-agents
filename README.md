@@ -27,10 +27,10 @@ Start a new session after the install.
 
 ## Sign in
 
-- The skill uses the command-line tool. At the first use, the agent asks to install it (`npm install -g @atomiq/cli`) and runs `atomiq login`, which opens your browser.
+- The skill uses the command-line tool. At the first use, the agent asks to install it (`npm install -g @atomiq-labs/cli`) and runs `atomiq login`, which opens your browser.
 - The MCP server has its own sign-in. In Claude Code, run `/mcp`, select `plugin:atomiq:atomiq` and authenticate. In Codex, run `codex mcp login atomiq`.
 - Claude Code receives the sign-in at `http://localhost:47654/callback`, and Codex at `http://127.0.0.1:47655/callback`. If another program uses that port, stop it and sign in again.
-- During the staging test, point the command-line tool to staging: `export ATOMIQ_API_URL=https://api.staging.tryatomiq.com`.
+- During the test, the command-line tool's test build (0.9.x) uses staging by default, and the skill also sets `ATOMIQ_API_URL=https://api.staging.tryatomiq.com`.
 
 ## Update and remove
 
@@ -51,4 +51,4 @@ The skill is the text of `https://tryatomiq.com/SKILL.md` with its section for C
 
 ## At launch
 
-In the two MCP files, replace the staging address with `https://mcp.tryatomiq.com/v1` and the staging client IDs with the production client IDs. Then copy the production skill text into `SKILL.md`.
+In the two MCP files, replace the staging address with `https://mcp.tryatomiq.com/v1` and the staging client IDs with the production client IDs. Then copy the production skill text into `SKILL.md`. The command-line tool moves to version 1.0.0, which uses production.

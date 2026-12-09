@@ -9,5 +9,11 @@
   },
   "homepage": "https://tryatomiq.com/agents",
   "repository": "https://github.com/Atomiq-Labs/atomiq-agents",
-  "keywords": ["spreadsheet", "excel", "xlsx", "financial-model"]
+  "keywords": [
+    "spreadsheet",
+    "excel",
+    "xlsx",
+    "financial-model"
+  ],
+  "license": "MIT"
 }
