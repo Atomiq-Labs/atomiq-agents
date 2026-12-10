@@ -5,7 +5,7 @@ description: Build, check and change spreadsheets and financial models with Atom
 
 # Atomiq
 
-Atomiq is an AI spreadsheet. Its agent builds and edits real workbooks and calculates every formula. You give Atomiq a job with the `atomiq` command-line tool. The person sees the result in the Atomiq app, or as an .xlsx file that you export for them.
+Atomiq is an AI spreadsheet. Its agent builds and edits real workbooks and calculates every formula. You give Atomiq a job with the `atomiq` command-line tool. The person sees the result live in the Atomiq app.
 
 ## When to use Atomiq
 
@@ -30,9 +30,10 @@ For anything detailed or complex — building or restructuring a model, many cel
 - Start a task: `atomiq run "<instruction>" --wait`. Add `--file <path>` once for each file. Atomiq accepts .xlsx or .xlsm files up to 5 MB. If the file is .csv, convert it to .xlsx first (one sheet), then send that file.
 - Work in one workbook: add `--workbook <workbook>` (its id or exact name). The Atomiq agent of that workbook does the work and continues the latest chat of the workbook, which the person also sees in the app. This task does not stop for approval. Add `--new-conversation` for a fresh start or an unrelated request. For work across workbooks, in folders or with files, leave out `--workbook`.
 - Show the person the task link that the command prints. The first time you give a task link in a conversation, also tell them once: open it in a browser window beside this one to watch the work live in Atomiq (the workbook as it changes, questions and approvals); later tasks show in that window by themselves. If the output says that an Atomiq window already shows the task, or that an open window asks to show it, tell them that instead.
+- When a task is done, show the person the result with the workbook link that the command prints ("Open the workbook: ..."): it opens the live workbook in Atomiq. Do not download the file to show the result. Offer the .xlsx file only when the person asks for one or wants to use it in another program.
 - To continue the same work later, pass `--conversation <id>` from the earlier output. The Atomiq agent then remembers the earlier messages.
 - After each task, tell the person how many credits it spent. Work through the API spends the same credits as work in the Atomiq app.
-- Save a workbook as a file: `atomiq workbooks export <workbook-id> -o <file.xlsx>`.
+- Save a workbook as a file, only when the person asks for one: `atomiq workbooks export <workbook-id> -o <file.xlsx>`.
 - Find a workbook: `atomiq workbooks list --search "<name>"`.
 - Add `--json` when you read the output with a program.
 
