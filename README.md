@@ -27,10 +27,10 @@ Start a new session after the install.
 
 ## Sign in
 
-- The skill uses the command-line tool. At the first use, the agent asks to install it (`npm install -g @atomiq-labs/cli`) and runs `atomiq login`, which opens your browser.
+- The skill uses the command-line tool. At the first use, the agent asks to install it (`npm install -g @atomiq-labs/cli@staging`) and runs `atomiq login`, which opens your browser. If an older build is installed, the agent asks to replace it with the test build.
 - The MCP server has its own sign-in. In Claude Code, run `/mcp`, select `plugin:atomiq:atomiq` and authenticate. In Codex, run `codex mcp login atomiq`.
 - Claude Code receives the sign-in at `http://localhost:47654/callback`, and Codex at `http://127.0.0.1:47655/callback`. If another program uses that port, stop it and sign in again.
-- During the test, the command-line tool's test build (0.9.x) uses staging by default, and the skill also sets `ATOMIQ_API_URL=https://api.staging.tryatomiq.com`.
+- During the test, the command-line tool's test build (`@atomiq-labs/cli@staging`, 1.0.0-staging.1 or later) uses staging by default and keeps its key in `~/.config/atomiq-staging/credentials`, apart from a production key. The skill also sets `ATOMIQ_API_URL=https://api.staging.tryatomiq.com`.
 
 ## Update and remove
 

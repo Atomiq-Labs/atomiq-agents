@@ -16,7 +16,7 @@ Atomiq is an AI spreadsheet. Its agent builds and edits real workbooks and calcu
 ## Set up once on each computer
 
 0. This is a test build of Atomiq. Before the first `atomiq` command, run `export ATOMIQ_API_URL=https://api.staging.tryatomiq.com` in the same shell, and keep it set.
-1. Run `atomiq --version`. If the command is missing, ask the person one time: "Install the Atomiq command-line tool with npm?" If they agree, run `npm install -g @atomiq-labs/cli`. You can also run `npx @atomiq-labs/cli` in place of `atomiq`.
+1. Run `atomiq --version`. If the command is missing, or the version does not end in `-staging.` and a number (an older build of the tool), ask the person one time: "Install the Atomiq command-line tool (test build) with npm?" If they agree, run `npm install -g @atomiq-labs/cli@staging`. You can also run `npx @atomiq-labs/cli@staging` in place of `atomiq`.
 2. Run `atomiq login` yourself. It opens the person's browser and prints an address and a code. Tell the person to sign in (or sign up) and click Allow. Let the command wait for up to 10 minutes; do not stop it. It prints "Signed in" with the vault and the credits. The key goes into a file on this computer and is never shown, so you never see it.
 3. Over SSH, in a cloud session or when no browser can open, run `atomiq login --code`. Give the person the address and the code. They open the address on any device, check that the page shows the same code, and click Allow.
 4. On a server or in CI, where no person can click: the person creates a key in Atomiq → Settings → Agents and API (https://app.staging.tryatomiq.com/library?settings=agents) and runs `atomiq keys add` on that machine, or sets `ATOMIQ_API_KEY`. Never ask the person to paste the key into this conversation. Never print, log or store the key yourself. A key works in one vault, with the permissions of the person.
@@ -100,4 +100,4 @@ In a terminal, use the command-line tool as this file describes, also when the A
 
 - Setup for people: https://tryatomiq.com/agents
 - API reference: https://tryatomiq.com/api-reference
-- Command-line tool: @atomiq-labs/cli 1.0.0
+- Command-line tool: @atomiq-labs/cli@staging (1.0.0-staging.1 or later, the test build)
