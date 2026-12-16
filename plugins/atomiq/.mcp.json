@@ -2,9 +2,9 @@
   "mcpServers": {
     "atomiq": {
       "type": "http",
-      "url": "https://mcp.staging.tryatomiq.com/v1",
+      "url": "https://mcp.tryatomiq.com/v1",
       "oauth": {
-        "clientId": "client_01M9DYW9M78T6KPN43D801GESY",
+        "clientId": "client_01M9XAZMTSBEWGZPRVA66F9825",
         "callbackPort": 47654
       }
     }
