@@ -114,4 +114,4 @@ If MCP is already connected, use it directly. In a terminal, use the command-lin
 
 - Setup for people: https://tryatomiq.com/agents
 - API reference: https://tryatomiq.com/api-reference
-- Command-line tool: @atomiq-labs/cli 1.0.0
+- Command-line tool: @atomiq-labs/cli 1.1.0
